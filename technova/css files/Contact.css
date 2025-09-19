@@ -1,0 +1,56 @@
+   body {
+     background-color: #f8f9fa;
+     font-family: 'Afacad', sans-serif;
+   }
+
+   .form-container {
+     background-color: white;
+     border-radius: 20px;
+     box-shadow: 0 0 20px rgba(11, 9, 9, 0.1);
+     padding: 40px;
+     margin-top: 30px;
+     border: solid rgb(57, 50, 50);
+   }
+
+   .image-box img {
+     width: 90%;
+     border-radius: 5px;
+   }
+
+   .brand-logos img {
+     max-height: 70px;
+     margin: 20px;
+   }
+
+
+   .social-icons i {
+     font-size: 15px;
+     margin-right: 15px;
+     color: #f9f7f0;
+   }
+   .nav-link.active {
+      border-bottom: 2px solid yellow;
+    }
+  footer {
+  background-color: #002a44;
+  color: white;
+  padding: 10px 0;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+.social-icons i {
+  font-size: 15px;
+  margin-right: 15px;
+}
+
+.footer p, .footer a {
+  font-size: 14px;
+}   

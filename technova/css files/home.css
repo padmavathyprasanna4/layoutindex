@@ -1,0 +1,91 @@
+body {
+  font-family: "Afacad", sans-serif;
+}
+
+.brand-logos img {
+  max-height: 70px;
+  margin: 20px;
+}
+
+.newsletter {
+  background-color: #f8f9fa;
+  padding: 30px 0;
+  text-align: center;
+}
+
+.social-icons i {
+  font-size: 15px;
+  margin-right: 15px;
+  color: #f9f7f0;
+}
+
+.logo-text {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.bottom-info {
+  background-color: #002b45;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-weight: bold;
+}
+.nav-link.active {
+  border-bottom: 2px solid yellow;
+}
+
+.btn-login {
+  background-color: #ffb32c;
+  color: white;
+}
+
+.offer-banner {
+  background: linear-gradient(to bottom right, #f0f0f0, #ffffff);
+  padding: 2rem;
+  border-radius: 10px;
+  position: relative;
+  margin-top: 20px;
+  overflow: hidden;
+}
+
+.offer-banner .left-img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.view-btn {
+  background-color: #ffb32c;
+  border: none;
+  color: white;
+  font-weight: 600;
+}
+
+.bottom-info {
+  background-color: #002b45;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-weight: bold;
+}
+
+/* Footer */
+footer {
+  background-color: #002a44;
+  color: white;
+  padding: 10px 0;
+}
+.social-icons i {
+  font-size: 15px;
+  margin-right: 15px;
+}
+footer a:hover {
+  text-decoration: underline;
+}
+footer a {
+  color: white;
+  text-decoration: none;
+}
+.container-nav{
+  background-color: #002b45;
+}

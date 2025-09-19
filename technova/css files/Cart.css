@@ -1,0 +1,66 @@
+.product-card {
+      position: relative;
+      padding: 20px;
+      border: 2px solid transparent;
+      border-radius: 10px;
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+
+    .product-card:hover {
+      box-shadow: 0 0 20px rgba(91, 91, 91, 0.5);
+    }
+
+    .heart-icon {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      font-size: 24px;
+      color: #000000;
+      opacity: 0;
+      transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+
+    .product-card:hover .heart-icon {
+      opacity: 1;
+      transform: scale(1.2);
+    }
+ 
+    .newsletter input {
+      border-radius: 10px;
+    }
+
+    .newsletter .btn {
+      border-top-left-radius: 0;
+      border-bottom-left-radius: 0;
+    }
+  .social-icons i {
+     font-size: 15px;
+     margin-right: 15px;
+     color: #f9f7f0;
+   }
+  footer {
+  background-color: #002a44;
+  color: white;
+  padding: 10px 0;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+.social-icons i {
+  font-size: 15px;
+  margin-right: 15px;
+}
+
+.footer p, .footer a {
+  font-size: 14px;
+}
+
+   

@@ -1,0 +1,75 @@
+ body {
+   background-color: #9c9595;
+   font-family: "Afacad", sans-serif;
+ }
+
+ .section-title-box {
+   background-color: #704116;
+   border-radius: 30px;
+   padding: 15px 25px;
+   color: white;
+ }
+
+ .section-title-box img {
+   max-width: 100%;
+   height: auto;
+ }
+
+ .section-title {
+   font-size: 1.4rem;
+   font-weight: 600;
+   margin-top: 20px;
+ }
+
+ .card img {
+   max-width: 50%;
+   margin-bottom: 5px;
+ }
+
+ .product-title {
+   text-align: center;
+   font-size: 0.9rem;
+   min-height: 60px;
+ }
+ .brand-logos img {
+     max-height: 70px;
+     margin: 20px;
+   }
+
+ .social-icons i {
+   font-size: 15px;
+   margin-right: 15px;
+   color: #dddbd6;
+ }
+
+ .logo-text {
+   font-weight: bold;
+   font-size: 1.2rem;
+ }
+
+.nav-link.active {
+      border-bottom: 2px solid yellow;
+    }
+  footer {
+  background-color: #002a44;
+  color: white;
+  padding: 10px 0;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+.social-icons i {
+  font-size: 15px;
+  margin-right: 15px;
+}
+
+.footer p, .footer a {
+  font-size: 14px;
+}    
